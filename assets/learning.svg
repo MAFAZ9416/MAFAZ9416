@@ -1,0 +1,89 @@
+<svg width="1200" height="430" viewBox="0 0 1200 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1200" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101725"/>
+      <stop offset="1" stop-color="#090D15"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <!-- Panel -->
+  <rect x="15" y="15" width="1170" height="400" rx="25"
+        fill="url(#panel)" stroke="#263040" stroke-width="1.5"/>
+
+  <!-- Ambient Glow -->
+  <circle cx="180" cy="100" r="100" fill="#8B5CF6" opacity="0.08" filter="url(#glow)"/>
+  <circle cx="1050" cy="350" r="100" fill="#22D3EE" opacity="0.05" filter="url(#glow)"/>
+
+  <!-- Header -->
+  <text x="55" y="70" fill="#A855F7" font-family="monospace" font-size="15" letter-spacing="4">
+    11 / THE NEXT LEVEL
+  </text>
+
+  <text x="55" y="115" fill="#E6EDF3" font-family="Arial" font-size="34" font-weight="bold">
+    Currently Learning
+  </text>
+
+  <text x="55" y="150" fill="#94A3B8" font-family="Arial" font-size="16">
+    Exploring new technologies and sharpening my skills.
+  </text>
+
+  <!-- Card 1 -->
+  <rect x="55" y="190" width="340" height="145" rx="18"
+        fill="#111827" stroke="#6D28D9" stroke-opacity="0.6"/>
+
+  <text x="85" y="230" fill="#A855F7" font-family="monospace" font-size="14">
+    01 / BACKEND
+  </text>
+
+  <text x="85" y="270" fill="#E6EDF3" font-family="Arial" font-size="24" font-weight="bold">
+    Advanced Django
+  </text>
+
+  <text x="85" y="300" fill="#94A3B8" font-family="Arial" font-size="15">
+    Scalable APIs &amp; architecture
+  </text>
+
+  <!-- Card 2 -->
+  <rect x="430" y="190" width="340" height="145" rx="18"
+        fill="#111827" stroke="#22D3EE" stroke-opacity="0.6"/>
+
+  <text x="460" y="230" fill="#22D3EE" font-family="monospace" font-size="14">
+    02 / DEVELOPMENT
+  </text>
+
+  <text x="460" y="270" fill="#E6EDF3" font-family="Arial" font-size="24" font-weight="bold">
+    Full Stack
+  </text>
+
+  <text x="460" y="300" fill="#94A3B8" font-family="Arial" font-size="15">
+    Frontend &amp; backend integration
+  </text>
+
+  <!-- Card 3 -->
+  <rect x="805" y="190" width="340" height="145" rx="18"
+        fill="#111827" stroke="#6D28D9" stroke-opacity="0.6"/>
+
+  <text x="835" y="230" fill="#A855F7" font-family="monospace" font-size="14">
+    03 / INTELLIGENCE
+  </text>
+
+  <text x="835" y="270" fill="#E6EDF3" font-family="Arial" font-size="24" font-weight="bold">
+    Artificial Intelligence
+  </text>
+
+  <text x="835" y="300" fill="#94A3B8" font-family="Arial" font-size="15">
+    AI tools &amp; intelligent applications
+  </text>
+
+  <!-- Bottom Quote -->
+  <text x="600" y="375" text-anchor="middle" fill="#64748B"
+        font-family="monospace" font-size="13" letter-spacing="2">
+    CURIOSITY NEVER STOPS
+  </text>
+
+</svg>
