@@ -1,0 +1,206 @@
+<svg width="1200" height="470" viewBox="0 0 1200 470" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1200" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101725"/>
+      <stop offset="1" stop-color="#090D15"/>
+    </linearGradient>
+
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- Panel -->
+  <rect x="15" y="15" width="1170" height="440" rx="25"
+        fill="url(#panel)" stroke="#263040" stroke-width="1.5"/>
+
+  <!-- Ambient Glow -->
+  <circle cx="1000" cy="100" r="110" fill="#8B5CF6" opacity="0.08" filter="url(#glow)"/>
+  <circle cx="200" cy="400" r="100" fill="#22D3EE" opacity="0.05" filter="url(#glow)"/>
+
+  <!-- Header -->
+  <text x="55" y="70" fill="#A855F7" font-family="monospace" font-size="15" letter-spacing="4">
+    09 / CONTRIBUTION ACTIVITY
+  </text>
+
+  <text x="55" y="115" fill="#E6EDF3" font-family="Arial" font-size="34" font-weight="bold">
+    Contribution Graph
+  </text>
+
+  <text x="55" y="150" fill="#94A3B8" font-family="Arial" font-size="16">
+    A visual representation of the coding journey.
+  </text>
+
+  <!-- Graph Frame -->
+  <rect x="55" y="180" width="1090" height="210" rx="16"
+        fill="#0A1019" stroke="#263040"/>
+
+  <!-- Month Labels -->
+  <text x="100" y="210" fill="#64748B" font-family="monospace" font-size="12">JAN</text>
+  <text x="240" y="210" fill="#64748B" font-family="monospace" font-size="12">FEB</text>
+  <text x="380" y="210" fill="#64748B" font-family="monospace" font-size="12">MAR</text>
+  <text x="520" y="210" fill="#64748B" font-family="monospace" font-size="12">APR</text>
+  <text x="660" y="210" fill="#64748B" font-family="monospace" font-size="12">MAY</text>
+  <text x="800" y="210" fill="#64748B" font-family="monospace" font-size="12">JUN</text>
+  <text x="940" y="210" fill="#64748B" font-family="monospace" font-size="12">JUL</text>
+  <text x="1060" y="210" fill="#64748B" font-family="monospace" font-size="12">AUG</text>
+
+  <!-- Contribution Grid Row 1 -->
+  <g fill="#161B22">
+    <rect x="100" y="230" width="13" height="13" rx="3"/>
+    <rect x="120" y="230" width="13" height="13" rx="3"/>
+    <rect x="140" y="230" width="13" height="13" rx="3"/>
+    <rect x="160" y="230" width="13" height="13" rx="3"/>
+    <rect x="180" y="230" width="13" height="13" rx="3"/>
+    <rect x="200" y="230" width="13" height="13" rx="3"/>
+    <rect x="220" y="230" width="13" height="13" rx="3"/>
+    <rect x="240" y="230" width="13" height="13" rx="3"/>
+    <rect x="260" y="230" width="13" height="13" rx="3"/>
+    <rect x="280" y="230" width="13" height="13" rx="3"/>
+    <rect x="300" y="230" width="13" height="13" rx="3"/>
+    <rect x="320" y="230" width="13" height="13" rx="3"/>
+    <rect x="340" y="230" width="13" height="13" rx="3"/>
+    <rect x="360" y="230" width="13" height="13" rx="3"/>
+    <rect x="380" y="230" width="13" height="13" rx="3"/>
+    <rect x="400" y="230" width="13" height="13" rx="3"/>
+    <rect x="420" y="230" width="13" height="13" rx="3"/>
+    <rect x="440" y="230" width="13" height="13" rx="3"/>
+    <rect x="460" y="230" width="13" height="13" rx="3"/>
+    <rect x="480" y="230" width="13" height="13" rx="3"/>
+    <rect x="500" y="230" width="13" height="13" rx="3"/>
+    <rect x="520" y="230" width="13" height="13" rx="3"/>
+    <rect x="540" y="230" width="13" height="13" rx="3"/>
+    <rect x="560" y="230" width="13" height="13" rx="3"/>
+    <rect x="580" y="230" width="13" height="13" rx="3"/>
+    <rect x="600" y="230" width="13" height="13" rx="3"/>
+    <rect x="620" y="230" width="13" height="13" rx="3"/>
+    <rect x="640" y="230" width="13" height="13" rx="3"/>
+    <rect x="660" y="230" width="13" height="13" rx="3"/>
+    <rect x="680" y="230" width="13" height="13" rx="3"/>
+    <rect x="700" y="230" width="13" height="13" rx="3"/>
+    <rect x="720" y="230" width="13" height="13" rx="3"/>
+    <rect x="740" y="230" width="13" height="13" rx="3"/>
+    <rect x="760" y="230" width="13" height="13" rx="3"/>
+    <rect x="780" y="230" width="13" height="13" rx="3"/>
+    <rect x="800" y="230" width="13" height="13" rx="3"/>
+    <rect x="820" y="230" width="13" height="13" rx="3"/>
+    <rect x="840" y="230" width="13" height="13" rx="3"/>
+    <rect x="860" y="230" width="13" height="13" rx="3"/>
+    <rect x="880" y="230" width="13" height="13" rx="3"/>
+    <rect x="900" y="230" width="13" height="13" rx="3"/>
+    <rect x="920" y="230" width="13" height="13" rx="3"/>
+    <rect x="940" y="230" width="13" height="13" rx="3"/>
+    <rect x="960" y="230" width="13" height="13" rx="3"/>
+    <rect x="980" y="230" width="13" height="13" rx="3"/>
+    <rect x="1000" y="230" width="13" height="13" rx="3"/>
+    <rect x="1020" y="230" width="13" height="13" rx="3"/>
+    <rect x="1040" y="230" width="13" height="13" rx="3"/>
+    <rect x="1060" y="230" width="13" height="13" rx="3"/>
+    <rect x="1080" y="230" width="13" height="13" rx="3"/>
+  </g>
+
+  <!-- Contribution Levels -->
+  <g>
+    <!-- Row 2 -->
+    <rect x="120" y="250" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="180" y="250" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="240" y="250" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="300" y="250" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="360" y="250" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="420" y="250" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="480" y="250" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="540" y="250" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="600" y="250" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="660" y="250" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="720" y="250" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="780" y="250" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="840" y="250" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="900" y="250" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="960" y="250" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="1020" y="250" width="13" height="13" rx="3" fill="#22D3EE"/>
+
+    <!-- Row 3 -->
+    <rect x="100" y="270" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="140" y="270" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="200" y="270" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="260" y="270" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="320" y="270" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="380" y="270" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="440" y="270" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="500" y="270" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="560" y="270" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="620" y="270" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="680" y="270" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="740" y="270" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="800" y="270" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="860" y="270" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="920" y="270" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="980" y="270" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="1040" y="270" width="13" height="13" rx="3" fill="#22D3EE"/>
+
+    <!-- Row 4 -->
+    <rect x="120" y="290" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="180" y="290" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="220" y="290" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="280" y="290" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="340" y="290" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="400" y="290" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="460" y="290" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="520" y="290" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="580" y="290" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="640" y="290" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="700" y="290" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="760" y="290" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="820" y="290" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="880" y="290" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="940" y="290" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="1000" y="290" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="1060" y="290" width="13" height="13" rx="3" fill="#22D3EE"/>
+
+    <!-- Row 5 -->
+    <rect x="140" y="310" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="200" y="310" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="260" y="310" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="320" y="310" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="380" y="310" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="440" y="310" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="500" y="310" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="560" y="310" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="620" y="310" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="680" y="310" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="740" y="310" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="800" y="310" width="13" height="13" rx="3" fill="#8B5CF6"/>
+    <rect x="860" y="310" width="13" height="13" rx="3" fill="#A855F7"/>
+    <rect x="920" y="310" width="13" height="13" rx="3" fill="#6D28D9"/>
+    <rect x="980" y="310" width="13" height="13" rx="3" fill="#22D3EE"/>
+    <rect x="1040" y="310" width="13" height="13" rx="3" fill="#8B5CF6"/>
+  </g>
+
+  <!-- Legend -->
+  <text x="100" y="355" fill="#94A3B8" font-family="Arial" font-size="13">
+    Less
+  </text>
+
+  <rect x="145" y="345" width="13" height="13" rx="3" fill="#161B22"/>
+  <rect x="165" y="345" width="13" height="13" rx="3" fill="#6D28D9"/>
+  <rect x="185" y="345" width="13" height="13" rx="3" fill="#8B5CF6"/>
+  <rect x="205" y="345" width="13" height="13" rx="3" fill="#A855F7"/>
+  <rect x="225" y="345" width="13" height="13" rx="3" fill="#22D3EE"/>
+
+  <text x="250" y="355" fill="#94A3B8" font-family="Arial" font-size="13">
+    More
+  </text>
+
+  <!-- Status -->
+  <text x="600" y="425" text-anchor="middle" fill="#64748B"
+        font-family="monospace" font-size="13" letter-spacing="2">
+    EVERY COMMIT IS A STEP FORWARD
+  </text>
+
+</svg>
