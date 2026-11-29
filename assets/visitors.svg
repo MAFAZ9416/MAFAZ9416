@@ -25,11 +25,11 @@
   </text>
 
   <text x="55" y="115" fill="#E6EDF3" font-family="Arial" font-size="34" font-weight="bold">
-    Profile Visitors
+    Profile Views
   </text>
 
   <text x="55" y="150" fill="#94A3B8" font-family="Arial" font-size="16">
-    Thanks for stopping by my GitHub profile.
+    Page hits, not unique visitors.
   </text>
 
   <!-- Visitor Counter Card -->
@@ -51,13 +51,13 @@
     Every visit inspires the next creation.
   </text>
 
-  <!-- Counter Placeholder -->
+  <!-- The live counter is embedded in the README below this panel. -->
   <rect x="850" y="195" width="250" height="35" rx="10"
         fill="#6D28D9" opacity="0.2" stroke="#A855F7" stroke-opacity="0.4"/>
 
   <text x="975" y="218" text-anchor="middle" fill="#A855F7"
         font-family="monospace" font-size="14">
-    VISITOR COUNTER
+    LIVE COUNTER BELOW
   </text>
 
 </svg>

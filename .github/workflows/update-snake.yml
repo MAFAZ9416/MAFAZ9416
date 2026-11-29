@@ -1,0 +1,45 @@
+name: Update contribution snake
+
+on:
+  schedule:
+    - cron: "31 2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - .github/workflows/update-snake.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate the contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: MAFAZ9416
+          outputs: |
+            assets/snake.svg?color_snake=%23A855F7&color_dots=%230E131B,%23263040,%236D28D9,%238B5CF6,%2322D3EE
+
+      - name: Commit changed snake SVG
+        run: |
+          git add assets/snake.svg
+          if git diff --cached --quiet; then
+            echo "Contribution snake is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh contribution snake"
+          git push

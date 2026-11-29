@@ -1,0 +1,29 @@
+name: Update profile charts
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - scripts/generate_chart.py
+      - .github/workflows/update-chart.yml
+      - .github/workflows/streak-stats.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    uses: ./.github/workflows/streak-stats.yml
+    permissions:
+      contents: write
+    secrets:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,40 @@
+name: Refresh profile statistics
+
+on:
+  workflow_call:
+    secrets:
+      GITHUB_TOKEN:
+        required: true
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate profile data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_chart.py
+
+      - name: Commit changed dashboard SVGs
+        run: |
+          git add assets/github-stats.svg assets/top-languages.svg assets/streak.svg assets/achievements.svg assets/contributions.svg assets/projects.svg
+          if git diff --cached --quiet; then
+            echo "Dashboard SVGs are already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile dashboard data"
+          git push
