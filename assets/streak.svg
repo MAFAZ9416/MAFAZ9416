@@ -1,8 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-  <rect width="1200" height="300" fill="#05070D"/>
-  <rect x="40" y="25" width="1120" height="250" rx="24" fill="#0E131B" stroke="#263040"/>
-  <text x="70" y="75" fill="#A855F7" font-family="monospace" font-size="14" letter-spacing="3">07 / PUBLIC CONTRIBUTIONS</text>
-  <text x="70" y="120" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="30" font-weight="bold">GitHub Streak Analytics</text>
-  <text x="600" y="190" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="16">AWAITING THE FIRST SUCCESSFUL WORKFLOW RUN</text>
-  <text x="600" y="225" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="12">STREAKS USE CONSECUTIVE DAYS WITH PUBLIC CONTRIBUTIONS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#101725"/><stop offset="100%" stop-color="#090D15"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop offset="0%" stop-color="#8B5CF6" stop-opacity=".16"/><stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+  <filter id="softGlow"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="1200" height="390" fill="#05070D"/>
+<ellipse cx="600" cy="195" rx="530" ry="195" fill="url(#glow)"/>
+<rect x="40" y="25" width="1120" height="340" rx="24" fill="url(#panel)" stroke="#263040" stroke-width="1.5"/>
+<rect x="40" y="25" width="1120" height="340" rx="24" fill="#8B5CF6" opacity=".025" filter="url(#softGlow)"/>
+<text x="70" y="68" fill="#A855F7" font-family="monospace" font-size="14" letter-spacing="3">07 / PUBLIC CONTRIBUTIONS</text>
+<text x="70" y="112" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="30" font-weight="bold">GitHub Streak Analytics</text>
+<g><rect x="75" y="165" width="325" height="135" rx="20" fill="#0C1420" stroke="#263040"/><rect x="76" y="166" width="323" height="133" rx="20" fill="none" stroke="#C084FC" stroke-opacity=".4"/><text x="237" y="210" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="13">CURRENT STREAK</text><text x="237" y="260" text-anchor="middle" fill="#C084FC" font-family="Arial,sans-serif" font-size="28" font-weight="bold">20 days</text></g><g><rect x="430" y="165" width="325" height="135" rx="20" fill="#0C1420" stroke="#263040"/><rect x="431" y="166" width="323" height="133" rx="20" fill="none" stroke="#22D3EE" stroke-opacity=".4"/><text x="592" y="210" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="13">LONGEST STREAK | 365D</text><text x="592" y="260" text-anchor="middle" fill="#22D3EE" font-family="Arial,sans-serif" font-size="28" font-weight="bold">20 days</text></g><g><rect x="785" y="165" width="325" height="135" rx="20" fill="#0C1420" stroke="#263040"/><rect x="786" y="166" width="323" height="133" rx="20" fill="none" stroke="#A855F7" stroke-opacity=".4"/><text x="947" y="210" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="13">CONTRIBUTIONS | 365D</text><text x="947" y="260" text-anchor="middle" fill="#A855F7" font-family="Arial,sans-serif" font-size="28" font-weight="bold">394</text></g><text x="600" y="345" text-anchor="middle" fill="#64748B" font-family="monospace" font-size="12">STREAK = CONSECUTIVE CALENDAR DAYS WITH AT LEAST ONE PUBLIC CONTRIBUTION</text>
 </svg>
