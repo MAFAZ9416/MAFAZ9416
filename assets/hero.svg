@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101724"/>
+      <stop offset="100%" stop-color="#080C14"/>
+    </linearGradient>
+
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+
+    <linearGradient id="textGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <radialGradient id="heroGlow">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="650" fill="#05070D"/>
+
+  <!-- Ambient glow -->
+  <ellipse cx="600" cy="320" rx="500" ry="330" fill="url(#heroGlow)"/>
+  <ellipse cx="600" cy="320" rx="400" ry="250" fill="#8B5CF6" opacity="0.08" filter="url(#glow)"/>
+
+  <!-- Outer frame -->
+  <rect x="35" y="30" width="1130" height="590" rx="25"
+        fill="#0A0E17" stroke="#263040" stroke-width="2" filter="url(#shadow)"/>
+
+  <!-- Top browser bar -->
+  <rect x="35" y="30" width="1130" height="55" rx="25" fill="#111824"/>
+  <rect x="35" y="65" width="1130" height="20" fill="#111824"/>
+
+  <!-- Browser dots -->
+  <circle cx="72" cy="57" r="6" fill="#F87171"/>
+  <circle cx="92" cy="57" r="6" fill="#FBBF24"/>
+  <circle cx="112" cy="57" r="6" fill="#34D399"/>
+
+  <!-- Browser title -->
+  <text x="600" y="62" text-anchor="middle"
+        fill="#94A3B8" font-family="monospace" font-size="13">
+    github.com / MAFAZ9416
+  </text>
+
+  <!-- Header line -->
+  <line x1="35" y1="85" x2="1165" y2="85" stroke="#263040"/>
+
+  <!-- Small terminal badge -->
+  <rect x="85" y="115" width="230" height="40" rx="12"
+        fill="#121B29" stroke="#8B5CF6" stroke-opacity="0.5"/>
+
+  <circle cx="105" cy="135" r="5" fill="#22D3EE"/>
+  <text x="125" y="140" fill="#A5B4FC" font-family="monospace" font-size="13">
+    DEVELOPER_PROFILE
+  </text>
+
+  <!-- Avatar glow -->
+  <circle cx="260" cy="285" r="140" fill="#8B5CF6" opacity="0.15" filter="url(#glow)"/>
+
+  <!-- Avatar frame -->
+  <rect x="115" y="175" width="290" height="290" rx="28"
+        fill="#111827" stroke="#8B5CF6" stroke-width="2"/>
+
+  <!-- Avatar decorative border -->
+  <rect x="125" y="185" width="270" height="270" rx="20"
+        fill="none" stroke="#22D3EE" stroke-opacity="0.35"/>
+
+  <!-- Avatar placeholder -->
+  <circle cx="260" cy="285" r="80" fill="#1E293B"/>
+
+  <!-- User icon -->
+  <circle cx="260" cy="260" r="42" fill="#A855F7" opacity="0.85"/>
+  <ellipse cx="260" cy="370" rx="75" ry="50" fill="#8B5CF6" opacity="0.85"/>
+
+  <!-- Avatar icon details -->
+  <circle cx="260" cy="260" r="42" fill="none" stroke="#C4B5FD" stroke-width="2"/>
+  <ellipse cx="260" cy="370" rx="75" ry="50" fill="none" stroke="#C4B5FD" stroke-width="2"/>
+
+  <!-- Avatar corner details -->
+  <path d="M115 215 L115 195 Q115 175 135 175 L155 175"
+        fill="none" stroke="#22D3EE" stroke-width="4"/>
+  <path d="M365 175 L385 175 Q405 175 405 195 L405 215"
+        fill="none" stroke="#22D3EE" stroke-width="4"/>
+  <path d="M115 425 L115 445 Q115 465 135 465 L155 465"
+        fill="none" stroke="#22D3EE" stroke-width="4"/>
+  <path d="M365 465 L385 465 Q405 465 405 445 L405 425"
+        fill="none" stroke="#22D3EE" stroke-width="4"/>
+
+  <!-- Avatar status -->
+  <circle cx="385" cy="430" r="20" fill="#0E131B" stroke="#263040" stroke-width="2"/>
+  <circle cx="385" cy="430" r="10" fill="#34D399"/>
+  <circle cx="385" cy="430" r="15" fill="#34D399" opacity="0.2"/>
+
+  <!-- Identity section -->
+  <text x="455" y="205" fill="#94A3B8" font-family="monospace" font-size="16">
+    HELLO, WORLD! I'M
+  </text>
+
+  <text x="455" y="265" fill="#E6EDF3" font-family="Arial, sans-serif"
+        font-size="43" font-weight="bold">
+    MOHAMMED
+  </text>
+
+  <text x="455" y="315" fill="url(#textGradient)"
+        font-family="Arial, sans-serif" font-size="43" font-weight="bold">
+    MAFAZ
+  </text>
+
+  <!-- Profession -->
+  <rect x="455" y="340" width="390" height="45" rx="10"
+        fill="#131B29" stroke="#8B5CF6" stroke-opacity="0.5"/>
+
+  <circle cx="480" cy="362" r="5" fill="#22D3EE"/>
+
+  <text x="500" y="368" fill="#C4B5FD"
+        font-family="monospace" font-size="17">
+    BACKEND DEVELOPER
+  </text>
+
+  <!-- Tagline -->
+  <text x="455" y="425" fill="#CBD5E1"
+        font-family="Arial, sans-serif" font-size="20">
+    Building the logic behind
+  </text>
+
+  <text x="455" y="455" fill="#CBD5E1"
+        font-family="Arial, sans-serif" font-size="20">
+    the digital world.
+  </text>
+
+  <!-- Location -->
+  <circle cx="465" cy="500" r="5" fill="#34D399"/>
+
+  <text x="485" y="506" fill="#94A3B8"
+        font-family="monospace" font-size="15">
+    Python • Django • REST APIs
+  </text>
+
+  <!-- Floating Python Card -->
+  <g filter="url(#shadow)">
+    <rect x="880" y="155" width="220" height="100" rx="18"
+          fill="#111827" stroke="#263040" stroke-width="1.5"/>
+
+    <rect x="880" y="155" width="220" height="100" rx="18"
+          fill="#8B5CF6" opacity="0.05"/>
+
+    <!-- Python icon simplified -->
+    <rect x="915" y="180" width="48" height="42" rx="10" fill="#3776AB"/>
+    <rect x="939" y="197" width="48" height="42" rx="10" fill="#FFD43B"/>
+
+    <circle cx="930" cy="190" r="3" fill="#FFFFFF"/>
+    <circle cx="955" cy="228" r="3" fill="#FFFFFF"/>
+
+    <text x="1000" y="195" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="17" font-weight="bold">
+      PYTHON
+    </text>
+
+    <text x="1000" y="220" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      Core Language
+    </text>
+  </g>
+
+  <!-- Floating Django Card -->
+  <g filter="url(#shadow)">
+    <rect x="880" y="285" width="220" height="100" rx="18"
+          fill="#111827" stroke="#263040" stroke-width="1.5"/>
+
+    <rect x="915" y="315" width="48" height="48" rx="12" fill="#092E20"/>
+
+    <text x="939" y="348" text-anchor="middle"
+          fill="#44B78B" font-family="Arial, sans-serif"
+          font-size="29" font-weight="bold">
+      D
+    </text>
+
+    <text x="980" y="330" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="17" font-weight="bold">
+      DJANGO
+    </text>
+
+    <text x="980" y="355" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      Web Framework
+    </text>
+  </g>
+
+  <!-- API Card -->
+  <g filter="url(#shadow)">
+    <rect x="880" y="415" width="220" height="100" rx="18"
+          fill="#111827" stroke="#263040" stroke-width="1.5"/>
+
+    <rect x="915" y="445" width="48" height="48" rx="12" fill="#082F49"/>
+
+    <text x="939" y="475" text-anchor="middle"
+          fill="#22D3EE" font-family="monospace"
+          font-size="16" font-weight="bold">
+      API
+    </text>
+
+    <text x="980" y="460" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="17" font-weight="bold">
+      REST API
+    </text>
+
+    <text x="980" y="485" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      Architecture
+    </text>
+  </g>
+
+  <!-- Decorative connection lines -->
+  <path d="M405 280 C430 280 430 240 455 240"
+        fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-opacity="0.5"/>
+
+  <path d="M845 200 C865 200 865 205 880 205"
+        fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-opacity="0.5"/>
+
+  <path d="M845 360 C865 360 865 335 880 335"
+        fill="none" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.5"/>
+
+  <path d="M845 460 C865 460 865 465 880 465"
+        fill="none" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.5"/>
+
+  <!-- Bottom terminal -->
+  <rect x="85" y="550" width="1030" height="45" rx="12"
+        fill="#080D16" stroke="#263040"/>
+
+  <circle cx="110" cy="572" r="5" fill="#34D399"/>
+
+  <text x="130" y="578" fill="#94A3B8"
+        font-family="monospace" font-size="14">
+    &gt; Developer mode activated
+  </text>
+
+  <text x="1085" y="578" text-anchor="end"
+        fill="#8B5CF6" font-family="monospace" font-size="14">
+    [ ONLINE ]
+  </text>
+
+  <!-- Bottom decoration -->
+  <line x1="50" y1="620" x2="1150" y2="620"
+        stroke="#8B5CF6" stroke-opacity="0.25"/>
+
+</svg>
