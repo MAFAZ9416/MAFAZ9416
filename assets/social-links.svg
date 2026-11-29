@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+
+  <defs>
+    <linearGradient id="cardGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080D16"/>
+    </linearGradient>
+
+    <linearGradient id="purpleGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <linearGradient id="cyanGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="260" fill="#05070D"/>
+
+  <!-- Section Heading -->
+  <text x="600" y="45" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="24"
+        font-weight="bold"
+        fill="#E6EDF3">
+    CONNECT WITH ME
+  </text>
+
+  <text x="600" y="72" text-anchor="middle"
+        font-family="monospace"
+        font-size="12"
+        fill="#94A3B8">
+    // LET'S BUILD SOMETHING TOGETHER
+  </text>
+
+  <!-- CARD 1 -->
+  <g transform="translate(55,105)">
+    <rect width="340" height="120" rx="20"
+          fill="#8B5CF6" opacity="0.12" filter="url(#glow)"/>
+
+    <rect width="340" height="120" rx="20"
+          fill="url(#cardGradient)"
+          stroke="#263040"
+          stroke-width="1.5"/>
+
+    <rect x="1" y="1" width="338" height="118" rx="20"
+          fill="none" stroke="#8B5CF6" stroke-opacity="0.45"/>
+
+    <!-- Icon -->
+    <rect x="25" y="30" width="60" height="60" rx="15"
+          fill="#1A1230" stroke="#8B5CF6" stroke-opacity="0.5"/>
+
+    <text x="55" y="69" text-anchor="middle"
+          font-family="monospace" font-size="26"
+          font-weight="bold" fill="#C084FC">
+      &lt;/&gt;
+    </text>
+
+    <!-- Text -->
+    <text x="110" y="48"
+          font-family="Arial, sans-serif"
+          font-size="19" font-weight="bold"
+          fill="#E6EDF3">
+      PORTFOLIO
+    </text>
+
+    <text x="110" y="72"
+          font-family="monospace"
+          font-size="13"
+          fill="#94A3B8">
+      Explore my work
+    </text>
+
+    <text x="110" y="98"
+          font-family="monospace"
+          font-size="12"
+          fill="#A855F7">
+      OPEN WEBSITE →
+    </text>
+  </g>
+
+  <!-- CARD 2 -->
+  <g transform="translate(430,105)">
+    <rect width="340" height="120" rx="20"
+          fill="#22D3EE" opacity="0.10" filter="url(#glow)"/>
+
+    <rect width="340" height="120" rx="20"
+          fill="url(#cardGradient)"
+          stroke="#263040"
+          stroke-width="1.5"/>
+
+    <rect x="1" y="1" width="338" height="118" rx="20"
+          fill="none" stroke="#22D3EE" stroke-opacity="0.45"/>
+
+    <!-- LinkedIn Icon -->
+    <rect x="25" y="30" width="60" height="60" rx="15"
+          fill="#082F49" stroke="#22D3EE" stroke-opacity="0.5"/>
+
+    <text x="55" y="70" text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="28" font-weight="bold"
+          fill="#22D3EE">
+      in
+    </text>
+
+    <!-- Text -->
+    <text x="110" y="48"
+          font-family="Arial, sans-serif"
+          font-size="19" font-weight="bold"
+          fill="#E6EDF3">
+      LINKEDIN
+    </text>
+
+    <text x="110" y="72"
+          font-family="monospace"
+          font-size="13"
+          fill="#94A3B8">
+      Let's connect
+    </text>
+
+    <text x="110" y="98"
+          font-family="monospace"
+          font-size="12"
+          fill="#22D3EE">
+      CONNECT →
+    </text>
+  </g>
+
+  <!-- CARD 3 -->
+  <g transform="translate(805,105)">
+    <rect width="340" height="120" rx="20"
+          fill="#8B5CF6" opacity="0.12" filter="url(#glow)"/>
+
+    <rect width="340" height="120" rx="20"
+          fill="url(#cardGradient)"
+          stroke="#263040"
+          stroke-width="1.5"/>
+
+    <rect x="1" y="1" width="338" height="118" rx="20"
+          fill="none" stroke="#8B5CF6" stroke-opacity="0.45"/>
+
+    <!-- Instagram Icon -->
+    <rect x="25" y="30" width="60" height="60" rx="15"
+          fill="#241330" stroke="#A855F7" stroke-opacity="0.5"/>
+
+    <rect x="38" y="43" width="34" height="34" rx="10"
+          fill="none" stroke="#C084FC" stroke-width="3"/>
+
+    <circle cx="55" cy="60" r="8"
+            fill="none" stroke="#C084FC" stroke-width="3"/>
+
+    <circle cx="66" cy="48" r="3" fill="#C084FC"/>
+
+    <!-- Text -->
+    <text x="110" y="48"
+          font-family="Arial, sans-serif"
+          font-size="19" font-weight="bold"
+          fill="#E6EDF3">
+      INSTAGRAM
+    </text>
+
+    <text x="110" y="72"
+          font-family="monospace"
+          font-size="13"
+          fill="#94A3B8">
+      Follow my journey
+    </text>
+
+    <text x="110" y="98"
+          font-family="monospace"
+          font-size="12"
+          fill="#A855F7">
+      FOLLOW →
+    </text>
+  </g>
+
+</svg>
