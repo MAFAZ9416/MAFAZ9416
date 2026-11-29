@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3000" viewBox="0 0 1200 3000">
+  <defs>
+    <!-- Background -->
+    <linearGradient id="space" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05070D"/>
+      <stop offset="50%" stop-color="#080B14"/>
+      <stop offset="100%" stop-color="#05070D"/>
+    </linearGradient>
+
+    <!-- Purple glow -->
+    <radialGradient id="purpleGlow">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cyan glow -->
+    <radialGradient id="cyanGlow">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cube -->
+    <linearGradient id="cubeFront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+
+    <linearGradient id="cubeSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+
+    <!-- Cube glow -->
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <!-- Star glow -->
+    <filter id="starGlow">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+
+  <!-- Main canvas -->
+  <rect width="1200" height="3000" fill="url(#space)"/>
+
+  <!-- Atmospheric lighting -->
+  <ellipse cx="300" cy="400" rx="600" ry="500" fill="url(#purpleGlow)"/>
+  <ellipse cx="950" cy="1000" rx="500" ry="600" fill="url(#cyanGlow)"/>
+  <ellipse cx="250" cy="1900" rx="500" ry="600" fill="url(#purpleGlow)"/>
+  <ellipse cx="900" cy="2600" rx="600" ry="500" fill="url(#cyanGlow)"/>
+
+  <!-- Space stars -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <circle cx="80" cy="120" r="1.5"/>
+    <circle cx="250" cy="80" r="1"/>
+    <circle cx="410" cy="220" r="1.4"/>
+    <circle cx="900" cy="140" r="1.5"/>
+    <circle cx="1120" cy="220" r="1"/>
+    <circle cx="180" cy="500" r="1"/>
+    <circle cx="1050" cy="600" r="1.5"/>
+    <circle cx="700" cy="750" r="1"/>
+    <circle cx="150" cy="950" r="1.4"/>
+    <circle cx="950" cy="1150" r="1"/>
+    <circle cx="300" cy="1400" r="1.5"/>
+    <circle cx="1100" cy="1500" r="1"/>
+    <circle cx="500" cy="1750" r="1"/>
+    <circle cx="200" cy="2000" r="1.4"/>
+    <circle cx="1000" cy="2150" r="1"/>
+    <circle cx="650" cy="2300" r="1.5"/>
+    <circle cx="100" cy="2500" r="1"/>
+    <circle cx="900" cy="2700" r="1.5"/>
+    <circle cx="400" cy="2850" r="1"/>
+  </g>
+
+  <!-- Purple stars -->
+  <g fill="#A855F7" opacity="0.8">
+    <circle cx="200" cy="350" r="2"/>
+    <circle cx="850" cy="350" r="2"/>
+    <circle cx="1000" cy="800" r="2"/>
+    <circle cx="250" cy="1200" r="2"/>
+    <circle cx="850" cy="1600" r="2"/>
+    <circle cx="350" cy="2100" r="2"/>
+    <circle cx="750" cy="2450" r="2"/>
+  </g>
+
+  <!-- Glowing particles -->
+  <g fill="#22D3EE" opacity="0.8">
+    <circle cx="350" cy="600" r="2"/>
+    <circle cx="800" cy="450" r="2"/>
+    <circle cx="1100" cy="1000" r="2"/>
+    <circle cx="150" cy="1650" r="2"/>
+    <circle cx="600" cy="1900" r="2"/>
+    <circle cx="950" cy="2400" r="2"/>
+  </g>
+
+  <!-- Floating Cube 1 -->
+  <g transform="translate(120 300)">
+    <polygon points="0,-30 30,-15 0,0 -30,-15" fill="url(#cubeTop)"/>
+    <polygon points="-30,-15 0,0 0,35 -30,20" fill="url(#cubeFront)"/>
+    <polygon points="0,0 30,-15 30,20 0,35" fill="url(#cubeSide)"/>
+    <polygon points="0,-30 30,-15 0,0 -30,-15" fill="none" stroke="#C084FC" stroke-width="1.5"/>
+  </g>
+
+  <!-- Floating Cube 2 -->
+  <g transform="translate(1000 500)">
+    <polygon points="0,-40 40,-20 0,0 -40,-20" fill="url(#cubeTop)"/>
+    <polygon points="-40,-20 0,0 0,45 -40,25" fill="url(#cubeFront)"/>
+    <polygon points="0,0 40,-20 40,25 0,45" fill="url(#cubeSide)"/>
+    <polygon points="0,-40 40,-20 0,0 -40,-20" fill="none" stroke="#A855F7" stroke-width="1.5"/>
+  </g>
+
+  <!-- Floating Cube 3 -->
+  <g transform="translate(180 1100)">
+    <polygon points="0,-25 25,-12 0,0 -25,-12" fill="url(#cubeTop)"/>
+    <polygon points="-25,-12 0,0 0,30 -25,18" fill="url(#cubeFront)"/>
+    <polygon points="0,0 25,-12 25,18 0,30" fill="url(#cubeSide)"/>
+  </g>
+
+  <!-- Floating Cube 4 -->
+  <g transform="translate(950 1300)">
+    <polygon points="0,-35 35,-17 0,0 -35,-17" fill="url(#cubeTop)"/>
+    <polygon points="-35,-17 0,0 0,40 -35,23" fill="url(#cubeFront)"/>
+    <polygon points="0,0 35,-17 35,23 0,40" fill="url(#cubeSide)"/>
+  </g>
+
+  <!-- Floating Cube 5 -->
+  <g transform="translate(150 1900)">
+    <polygon points="0,-30 30,-15 0,0 -30,-15" fill="url(#cubeTop)"/>
+    <polygon points="-30,-15 0,0 0,35 -30,20" fill="url(#cubeFront)"/>
+    <polygon points="0,0 30,-15 30,20 0,35" fill="url(#cubeSide)"/>
+  </g>
+
+  <!-- Floating Cube 6 -->
+  <g transform="translate(1050 2200)">
+    <polygon points="0,-40 40,-20 0,0 -40,-20" fill="url(#cubeTop)"/>
+    <polygon points="-40,-20 0,0 0,45 -40,25" fill="url(#cubeFront)"/>
+    <polygon points="0,0 40,-20 40,25 0,45" fill="url(#cubeSide)"/>
+  </g>
+
+  <!-- Floating Cube 7 -->
+  <g transform="translate(300 2700)">
+    <polygon points="0,-25 25,-12 0,0 -25,-12" fill="url(#cubeTop)"/>
+    <polygon points="-25,-12 0,0 0,30 -25,18" fill="url(#cubeFront)"/>
+    <polygon points="0,0 25,-12 25,18 0,30" fill="url(#cubeSide)"/>
+  </g>
+
+  <!-- Decorative orbital lines -->
+  <g fill="none" stroke="#8B5CF6" stroke-width="1" opacity="0.12">
+    <ellipse cx="600" cy="450" rx="450" ry="120"/>
+    <ellipse cx="600" cy="1500" rx="500" ry="180"/>
+    <ellipse cx="600" cy="2600" rx="400" ry="150"/>
+  </g>
+
+  <!-- Subtle vertical light -->
+  <rect x="599" y="0" width="2" height="3000" fill="#8B5CF6" opacity="0.025"/>
+</svg>
