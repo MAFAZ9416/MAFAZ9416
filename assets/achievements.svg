@@ -1,0 +1,147 @@
+<svg width="1200" height="460" viewBox="0 0 1200 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1200" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101725"/>
+      <stop offset="1" stop-color="#090D15"/>
+    </linearGradient>
+
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#0891B2"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <!-- Background Panel -->
+  <rect x="15" y="15" width="1170" height="430" rx="25"
+        fill="url(#panel)" stroke="#263040" stroke-width="1.5"/>
+
+  <!-- Ambient Glow -->
+  <circle cx="180" cy="100" r="100" fill="#8B5CF6" opacity="0.08" filter="url(#glow)"/>
+  <circle cx="1050" cy="380" r="100" fill="#22D3EE" opacity="0.06" filter="url(#glow)"/>
+
+  <!-- Header -->
+  <text x="55" y="70" fill="#A855F7" font-family="monospace" font-size="15" letter-spacing="4">
+    08 / DEVELOPER MILESTONES
+  </text>
+
+  <text x="55" y="115" fill="#E6EDF3" font-family="Arial" font-size="34" font-weight="bold">
+    Achievements &amp; Milestones
+  </text>
+
+  <text x="55" y="150" fill="#94A3B8" font-family="Arial" font-size="16">
+    Every challenge is another step forward.
+  </text>
+
+  <!-- Card 1 -->
+  <rect x="55" y="190" width="250" height="190" rx="18"
+        fill="#111827" stroke="#6D28D9" stroke-opacity="0.6"/>
+
+  <circle cx="180" cy="245" r="42" fill="#8B5CF6" opacity="0.12"/>
+  <circle cx="180" cy="245" r="32" stroke="#A855F7" stroke-width="2"/>
+
+  <text x="180" y="258" text-anchor="middle" fill="#A855F7" font-size="36">⌘</text>
+
+  <text x="180" y="310" text-anchor="middle" fill="#E6EDF3"
+        font-family="Arial" font-size="20" font-weight="bold">
+    Builder
+  </text>
+
+  <text x="180" y="338" text-anchor="middle" fill="#94A3B8"
+        font-family="Arial" font-size="14">
+    Creating real-world projects
+  </text>
+
+  <text x="180" y="360" text-anchor="middle" fill="#8B5CF6"
+        font-family="monospace" font-size="12">
+    PROJECT DEVELOPMENT
+  </text>
+
+  <!-- Card 2 -->
+  <rect x="335" y="190" width="250" height="190" rx="18"
+        fill="#111827" stroke="#22D3EE" stroke-opacity="0.6"/>
+
+  <circle cx="460" cy="245" r="42" fill="#22D3EE" opacity="0.12"/>
+  <circle cx="460" cy="245" r="32" stroke="#22D3EE" stroke-width="2"/>
+
+  <text x="460" y="258" text-anchor="middle" fill="#22D3EE" font-size="36">⚡</text>
+
+  <text x="460" y="310" text-anchor="middle" fill="#E6EDF3"
+        font-family="Arial" font-size="20" font-weight="bold">
+    Problem Solver
+  </text>
+
+  <text x="460" y="338" text-anchor="middle" fill="#94A3B8"
+        font-family="Arial" font-size="14">
+    Logic &amp; debugging challenges
+  </text>
+
+  <text x="460" y="360" text-anchor="middle" fill="#22D3EE"
+        font-family="monospace" font-size="12">
+    LOGIC &amp; ALGORITHMS
+  </text>
+
+  <!-- Card 3 -->
+  <rect x="615" y="190" width="250" height="190" rx="18"
+        fill="#111827" stroke="#6D28D9" stroke-opacity="0.6"/>
+
+  <circle cx="740" cy="245" r="42" fill="#8B5CF6" opacity="0.12"/>
+  <circle cx="740" cy="245" r="32" stroke="#A855F7" stroke-width="2"/>
+
+  <text x="740" y="258" text-anchor="middle" fill="#A855F7" font-size="36">✦</text>
+
+  <text x="740" y="310" text-anchor="middle" fill="#E6EDF3"
+        font-family="Arial" font-size="20" font-weight="bold">
+    Backend Developer
+  </text>
+
+  <text x="740" y="338" text-anchor="middle" fill="#94A3B8"
+        font-family="Arial" font-size="14">
+    APIs &amp; backend architecture
+  </text>
+
+  <text x="740" y="360" text-anchor="middle" fill="#8B5CF6"
+        font-family="monospace" font-size="12">
+    DJANGO &amp; REST APIs
+  </text>
+
+  <!-- Card 4 -->
+  <rect x="895" y="190" width="250" height="190" rx="18"
+        fill="#111827" stroke="#22D3EE" stroke-opacity="0.6"/>
+
+  <circle cx="1020" cy="245" r="42" fill="#22D3EE" opacity="0.12"/>
+  <circle cx="1020" cy="245" r="32" stroke="#22D3EE" stroke-width="2"/>
+
+  <text x="1020" y="258" text-anchor="middle" fill="#22D3EE" font-size="36">◇</text>
+
+  <text x="1020" y="310" text-anchor="middle" fill="#E6EDF3"
+        font-family="Arial" font-size="20" font-weight="bold">
+    Continuous Learner
+  </text>
+
+  <text x="1020" y="338" text-anchor="middle" fill="#94A3B8"
+        font-family="Arial" font-size="14">
+    Learning &amp; evolving daily
+  </text>
+
+  <text x="1020" y="360" text-anchor="middle" fill="#22D3EE"
+        font-family="monospace" font-size="12">
+    GROWTH &amp; INNOVATION
+  </text>
+
+  <!-- Footer -->
+  <text x="600" y="415" text-anchor="middle" fill="#64748B"
+        font-family="monospace" font-size="13" letter-spacing="2">
+    LEARN  •  BUILD  •  BREAK  •  FIX  •  REPEAT
+  </text>
+
+</svg>
