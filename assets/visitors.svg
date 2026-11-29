@@ -1,0 +1,63 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101725"/>
+      <stop offset="1" stop-color="#090D15"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <!-- Panel -->
+  <rect x="15" y="15" width="1170" height="270" rx="25"
+        fill="url(#panel)" stroke="#263040" stroke-width="1.5"/>
+
+  <!-- Ambient Glow -->
+  <circle cx="180" cy="100" r="100" fill="#8B5CF6" opacity="0.08" filter="url(#glow)"/>
+  <circle cx="1050" cy="200" r="100" fill="#22D3EE" opacity="0.05" filter="url(#glow)"/>
+
+  <!-- Header -->
+  <text x="55" y="70" fill="#A855F7" font-family="monospace" font-size="15" letter-spacing="4">
+    12 / PROFILE ACTIVITY
+  </text>
+
+  <text x="55" y="115" fill="#E6EDF3" font-family="Arial" font-size="34" font-weight="bold">
+    Profile Visitors
+  </text>
+
+  <text x="55" y="150" fill="#94A3B8" font-family="Arial" font-size="16">
+    Thanks for stopping by my GitHub profile.
+  </text>
+
+  <!-- Visitor Counter Card -->
+  <rect x="55" y="175" width="1090" height="75" rx="16"
+        fill="#111827" stroke="#6D28D9" stroke-opacity="0.5"/>
+
+  <!-- Eye Icon -->
+  <circle cx="110" cy="212" r="22" fill="#8B5CF6" opacity="0.15"/>
+  <path d="M88 212 Q110 190 132 212 Q110 234 88 212Z"
+        stroke="#A855F7" stroke-width="2" fill="none"/>
+  <circle cx="110" cy="212" r="7" fill="#22D3EE"/>
+
+  <!-- Text -->
+  <text x="155" y="207" fill="#E6EDF3" font-family="Arial" font-size="22" font-weight="bold">
+    Visitor Counter
+  </text>
+
+  <text x="155" y="230" fill="#94A3B8" font-family="Arial" font-size="14">
+    Every visit inspires the next creation.
+  </text>
+
+  <!-- Counter Placeholder -->
+  <rect x="850" y="195" width="250" height="35" rx="10"
+        fill="#6D28D9" opacity="0.2" stroke="#A855F7" stroke-opacity="0.4"/>
+
+  <text x="975" y="218" text-anchor="middle" fill="#A855F7"
+        font-family="monospace" font-size="14">
+    VISITOR COUNTER
+  </text>
+
+</svg>
