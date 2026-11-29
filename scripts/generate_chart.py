@@ -21,6 +21,10 @@ ROOT = Path(__file__).resolve().parents[1]
 OWNER = "MAFAZ9416"
 API_URL = "https://api.github.com/graphql"
 COLORS = ("#8B5CF6", "#22D3EE", "#A855F7", "#34D399", "#FBBF24", "#60A5FA")
+FEATURED_PROJECTS = (("Progressly", "progressly"), ("VELTO Conversion", "velto"))
+MAX_PROJECT_CARDS = 4
+PROJECT_LINKS_START = "<!-- featured-project-links:start -->"
+PROJECT_LINKS_END = "<!-- featured-project-links:end -->"
 REPOSITORIES_QUERY = """
 query($login: String!, $cursor: String) {
   user(login: $login) {
@@ -36,6 +40,8 @@ query($login: String!, $cursor: String) {
         name
         url
         description
+        updatedAt
+        isArchived
         stargazerCount
         forkCount
         primaryLanguage { name }
@@ -416,48 +422,104 @@ def render_achievements(data: dict[str, Any], languages: dict[str, int]) -> str:
     )
 
 
-def render_projects(repositories: list[dict[str, Any]]) -> str:
+def select_projects(
+    repositories: list[dict[str, Any]],
+) -> list[tuple[str, dict[str, Any] | None]]:
     by_name = {repo["name"].casefold(): repo for repo in repositories}
-    projects = (("Progressly", "progressly"), ("VELTO Conversion", "velto"))
+    projects: list[tuple[str, dict[str, Any] | None]] = []
+    selected_names = {OWNER.casefold()}
+    for label, repository_name in FEATURED_PROJECTS:
+        projects.append((label, by_name.get(repository_name.casefold())))
+        selected_names.add(repository_name.casefold())
+
+    for repo in repositories:
+        if len(projects) >= MAX_PROJECT_CARDS:
+            break
+        name = repo["name"]
+        if (
+            name.casefold() in selected_names
+            or repo.get("isArchived")
+            or not (repo.get("description") or repo.get("primaryLanguage"))
+        ):
+            continue
+        projects.append((name, repo))
+        selected_names.add(name.casefold())
+    return projects
+
+
+def render_projects(repositories: list[dict[str, Any]]) -> str:
+    projects = select_projects(repositories)
     cards = []
     for index, (label, repository_name) in enumerate(projects):
-        x = 65 + index * 555
-        repo = by_name.get(repository_name.casefold())
-        border = "#8B5CF6" if index == 0 else "#22D3EE"
+        x = 65 + index % 2 * 555
+        y = 150 + index // 2 * 215
+        repo = repository_name
+        border = "#8B5CF6" if index % 2 == 0 else "#22D3EE"
         if repo:
-            name = html.escape(repo["name"])
-            description = html.escape(repo.get("description") or "No repository description provided.")
+            name = html.escape(str(repo.get("name") or label)[:34])
+            description = html.escape(
+                str(repo.get("description") or "No repository description provided.")[:62]
+            )
             language = (repo.get("primaryLanguage") or {}).get("name") or "No primary language"
+            url = str(repo.get("url") or "")
             details = (
-                f'<text x="{x + 28}" y="225" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="21" font-weight="bold">{name}</text>'
-                f'<text x="{x + 28}" y="260" fill="#94A3B8" font-family="Arial,sans-serif" font-size="14">{description[:58]}</text>'
-                f'<text x="{x + 28}" y="295" fill="#22D3EE" font-family="monospace" font-size="13">{html.escape(language)} | {int(repo["stargazerCount"])} stars | {int(repo["forkCount"])} forks</text>'
-                f'<text x="{x + 28}" y="328" fill="#C084FC" font-family="monospace" font-size="12">{html.escape(repo["url"])}</text>'
+                f'<text x="{x + 28}" y="{y + 72}" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="20" font-weight="bold">{name[:34]}</text>'
+                f'<text x="{x + 28}" y="{y + 103}" fill="#94A3B8" font-family="Arial,sans-serif" font-size="13">{description[:62]}</text>'
+                f'<text x="{x + 28}" y="{y + 137}" fill="#22D3EE" font-family="monospace" font-size="12">{html.escape(str(language))} | {int(repo.get("stargazerCount") or 0)} stars | {int(repo.get("forkCount") or 0)} forks</text>'
+                f'<text x="{x + 28}" y="{y + 168}" fill="#C084FC" font-family="monospace" font-size="11">{html.escape(url[:62])}</text>'
             )
         else:
             details = (
-                f'<text x="{x + 28}" y="235" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="21" font-weight="bold">{html.escape(label)}</text>'
-                f'<text x="{x + 28}" y="280" fill="#94A3B8" font-family="Arial,sans-serif" font-size="14">No public repository verified for this project.</text>'
-                f'<text x="{x + 28}" y="315" fill="#64748B" font-family="monospace" font-size="12">PROJECT CARD RETAINED | NO LINK OR METRICS</text>'
+                f'<text x="{x + 28}" y="{y + 76}" fill="#E6EDF3" font-family="Arial,sans-serif" font-size="20" font-weight="bold">{html.escape(label)}</text>'
+                f'<text x="{x + 28}" y="{y + 111}" fill="#94A3B8" font-family="Arial,sans-serif" font-size="13">No public repository verified for this project.</text>'
+                f'<text x="{x + 28}" y="{y + 146}" fill="#64748B" font-family="monospace" font-size="11">PROJECT CARD RETAINED | NO LINK OR METRICS</text>'
             )
         cards.append(
-            f'<rect x="{x}" y="155" width="520" height="205" rx="20" fill="#111827" stroke="{border}" stroke-opacity=".6"/>'
-            f'<text x="{x + 28}" y="190" fill="{border}" font-family="monospace" font-size="12" letter-spacing="2">{html.escape(label.upper())}</text>'
+            f'<rect x="{x}" y="{y}" width="520" height="195" rx="20" fill="#111827" stroke="{border}" stroke-opacity=".6"/>'
+            f'<text x="{x + 28}" y="{y + 31}" fill="{border}" font-family="monospace" font-size="11" letter-spacing="2">{html.escape(label.upper())}</text>'
             + details
         )
+    rows = (len(projects) + 1) // 2
+    note_y = 150 + rows * 215 + 30
     note = (
-        '<text x="600" y="395" text-anchor="middle" fill="#64748B" font-family="monospace" font-size="12">'
-        "PROJECT DATA IS READ FROM VERIFIED PUBLIC REPOSITORIES"
+        f'<text x="600" y="{note_y}" text-anchor="middle" fill="#64748B" font-family="monospace" font-size="12">'
+        "FEATURED PICKS + RECENT PUBLIC REPOSITORIES | LIVE DATA FROM GITHUB"
         "</text>"
     )
     return svg_document(
-        "Featured Projects", "10 / PROJECT SHOWCASE", "".join(cards) + note, 435
+        "Featured Projects", "10 / PROJECT SHOWCASE", "".join(cards) + note, note_y + 35
     )
+
+
+def update_project_links(repositories: list[dict[str, Any]]) -> str:
+    readme_path = ROOT / "README.md"
+    readme = readme_path.read_text(encoding="utf-8")
+    if readme.count(PROJECT_LINKS_START) != 1 or readme.count(PROJECT_LINKS_END) != 1:
+        raise RuntimeError("README project-link markers are missing or duplicated")
+    start = readme.index(PROJECT_LINKS_START)
+    end = readme.index(PROJECT_LINKS_END)
+    if start >= end:
+        raise RuntimeError("README project-link markers are out of order")
+
+    links = []
+    for _, repo in select_projects(repositories):
+        if repo and repo.get("url"):
+            name = html.escape(str(repo.get("name") or "Repository"))
+            url = html.escape(str(repo["url"]), quote=True)
+            links.append(f'<a href="{url}">{name}</a>')
+    link_content = " | ".join(links) or "No verified public project repositories are available."
+    section = (
+        f"{PROJECT_LINKS_START}\n"
+        f'<p align="center">{link_content}</p>\n'
+        f"{PROJECT_LINKS_END}"
+    )
+    return readme[:start] + section + readme[end + len(PROJECT_LINKS_END):]
 
 
 def write_outputs(data: dict[str, Any]) -> None:
     languages = aggregate_languages(data["repositories"])
     outputs = {
+        ROOT / "README.md": update_project_links(data["repositories"]),
         ROOT / "assets" / "github-stats.svg": render_stats(data),
         ROOT / "assets" / "top-languages.svg": render_languages(languages),
         ROOT / "assets" / "streak.svg": render_streak(data),
@@ -495,7 +557,7 @@ def main() -> int:
     except (RuntimeError, KeyError, TypeError, ValueError) as error:
         print(f"Profile data generation failed: {error}", file=sys.stderr)
         return 1
-    print("Updated six dashboard SVGs from GitHub public data.")
+    print("Updated dashboard SVGs and verified project links from GitHub public data.")
     return 0
 
 

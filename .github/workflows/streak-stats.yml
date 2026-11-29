@@ -15,6 +15,9 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -28,7 +31,7 @@ jobs:
 
       - name: Commit changed dashboard SVGs
         run: |
-          git add assets/github-stats.svg assets/top-languages.svg assets/streak.svg assets/achievements.svg assets/contributions.svg assets/projects.svg
+          git add README.md assets/github-stats.svg assets/top-languages.svg assets/streak.svg assets/achievements.svg assets/contributions.svg assets/projects.svg
           if git diff --cached --quiet; then
             echo "Dashboard SVGs are already current."
             exit 0
@@ -36,4 +39,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: refresh profile dashboard data"
-          git push
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

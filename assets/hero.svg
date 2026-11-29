@@ -76,29 +76,89 @@
     DEVELOPER_PROFILE
   </text>
 
-  <!-- Avatar glow -->
-  <circle cx="260" cy="285" r="140" fill="#8B5CF6" opacity="0.15" filter="url(#glow)"/>
-
-  <!-- Avatar frame -->
+  <!-- Holographic workstation -->
+  <circle cx="260" cy="315" r="145" fill="#8B5CF6" opacity="0.13" filter="url(#glow)"/>
   <rect x="115" y="175" width="290" height="290" rx="28"
-        fill="#111827" stroke="#8B5CF6" stroke-width="2"/>
-
-  <!-- Avatar decorative border -->
+        fill="#0B111C" stroke="#8B5CF6" stroke-width="2"/>
   <rect x="125" y="185" width="270" height="270" rx="20"
         fill="none" stroke="#22D3EE" stroke-opacity="0.35"/>
 
-  <!-- Avatar placeholder -->
-  <circle cx="260" cy="285" r="80" fill="#1E293B"/>
+  <!-- Circuit traces and data nodes -->
+  <path d="M137 268 H153 L161 276 M137 279 H149 M137 386 H157 L166 377"
+        fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M349 248 H370 L379 257 M354 366 H374 L383 357"
+        fill="none" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.5"/>
+  <circle cx="137" cy="268" r="3" fill="#22D3EE"/>
+  <circle cx="137" cy="386" r="3" fill="#22D3EE"/>
+  <circle cx="379" cy="257" r="3" fill="#A855F7"/>
+  <circle cx="383" cy="357" r="3" fill="#22D3EE"/>
 
-  <!-- User icon -->
-  <circle cx="260" cy="260" r="42" fill="#A855F7" opacity="0.85"/>
-  <ellipse cx="260" cy="370" rx="75" ry="50" fill="#8B5CF6" opacity="0.85"/>
+  <!-- Floating Python chip -->
+  <g filter="url(#shadow)">
+    <rect x="139" y="198" width="62" height="30" rx="9"
+          fill="#101A28" stroke="#22D3EE" stroke-opacity="0.65"/>
+    <rect x="148" y="206" width="17" height="12" rx="4" fill="#3776AB"/>
+    <rect x="157" y="211" width="17" height="12" rx="4" fill="#FFD43B"/>
+    <text x="181" y="217" fill="#94A3B8" font-family="monospace" font-size="9">PY</text>
+  </g>
 
-  <!-- Avatar icon details -->
-  <circle cx="260" cy="260" r="42" fill="none" stroke="#C4B5FD" stroke-width="2"/>
-  <ellipse cx="260" cy="370" rx="75" ry="50" fill="none" stroke="#C4B5FD" stroke-width="2"/>
+  <!-- Glass code display -->
+  <g filter="url(#shadow)">
+    <polygon points="165,229 326,229 341,344 180,344"
+             fill="#07111D" stroke="#22D3EE" stroke-width="1.6"/>
+    <polygon points="174,238 318,238 330,336 187,336"
+             fill="#0B1522" stroke="#263040" stroke-width="1"/>
+    <path d="M181 251 H323" stroke="#263040" stroke-width="1"/>
+    <circle cx="188" cy="246" r="2.5" fill="#F87171"/>
+    <circle cx="197" cy="246" r="2.5" fill="#FBBF24"/>
+    <circle cx="206" cy="246" r="2.5" fill="#34D399"/>
+    <text x="190" y="270" fill="#22D3EE" font-family="monospace" font-size="10">def</text>
+    <text x="211" y="270" fill="#C084FC" font-family="monospace" font-size="10">launch_api</text>
+    <text x="274" y="270" fill="#E6EDF3" font-family="monospace" font-size="10">():</text>
+    <text x="199" y="287" fill="#94A3B8" font-family="monospace" font-size="8">response = await client.get()</text>
+    <text x="199" y="304" fill="#22D3EE" font-family="monospace" font-size="9">return</text>
+    <text x="232" y="304" fill="#E6EDF3" font-family="monospace" font-size="9">{"status": "ready"}</text>
+    <text x="190" y="322" fill="#64748B" font-family="monospace" font-size="8"># build something useful</text>
+    <path d="M191 330 H240" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+  </g>
 
-  <!-- Avatar corner details -->
+  <!-- Perspective laptop base -->
+  <polygon points="180,347 341,347 373,382 208,382"
+           fill="#111827" stroke="#8B5CF6" stroke-width="1.5"/>
+  <polygon points="193,352 337,352 355,374 211,374"
+           fill="#0A111B" stroke="#263040" stroke-width="1"/>
+  <path d="M200 357 L343 357 M204 363 L348 363 M209 369 L352 369"
+        stroke="#263040" stroke-width="1"/>
+  <path d="M224 353 L228 374 M246 353 L250 374 M268 353 L272 374 M290 353 L294 374 M312 353 L316 374 M331 353 L335 374"
+        stroke="#263040" stroke-width="1"/>
+  <polygon points="258,360 294,360 303,370 265,370"
+           fill="#121D2C" stroke="#22D3EE" stroke-opacity="0.45"/>
+
+  <!-- Database cube and API connection nodes -->
+  <g>
+    <polygon points="140,306 151,300 162,306 151,313" fill="#22D3EE" fill-opacity="0.32" stroke="#22D3EE"/>
+    <polygon points="140,306 151,313 151,327 140,320" fill="#0891B2" fill-opacity="0.55" stroke="#22D3EE"/>
+    <polygon points="151,313 162,306 162,320 151,327" fill="#8B5CF6" fill-opacity="0.55" stroke="#A855F7"/>
+    <text x="151" y="340" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="8">DB</text>
+  </g>
+  <g fill="#0E131B" stroke-width="1.5">
+    <circle cx="366" cy="279" r="8" stroke="#22D3EE"/>
+    <circle cx="379" cy="304" r="6" stroke="#A855F7"/>
+    <circle cx="366" cy="329" r="8" stroke="#22D3EE"/>
+  </g>
+  <path d="M366 279 L379 304 L366 329" fill="none" stroke="#8B5CF6" stroke-opacity="0.7"/>
+  <circle cx="366" cy="279" r="2.5" fill="#22D3EE"/>
+  <circle cx="379" cy="304" r="2" fill="#C084FC"/>
+  <circle cx="366" cy="329" r="2.5" fill="#22D3EE"/>
+
+  <!-- Terminal glass panel -->
+  <rect x="139" y="405" width="208" height="30" rx="9"
+        fill="#0A111B" fill-opacity="0.92" stroke="#263040"/>
+  <circle cx="155" cy="420" r="3" fill="#34D399"/>
+  <text x="167" y="424" fill="#94A3B8" font-family="monospace" font-size="9">API // CONNECTED</text>
+  <text x="330" y="424" text-anchor="end" fill="#22D3EE" font-family="monospace" font-size="9">200 OK</text>
+
+  <!-- Hero frame corner details -->
   <path d="M115 215 L115 195 Q115 175 135 175 L155 175"
         fill="none" stroke="#22D3EE" stroke-width="4"/>
   <path d="M365 175 L385 175 Q405 175 405 195 L405 215"
@@ -108,7 +168,7 @@
   <path d="M365 465 L385 465 Q405 465 405 445 L405 425"
         fill="none" stroke="#22D3EE" stroke-width="4"/>
 
-  <!-- Avatar status -->
+  <!-- Connection status -->
   <circle cx="385" cy="430" r="20" fill="#0E131B" stroke="#263040" stroke-width="2"/>
   <circle cx="385" cy="430" r="10" fill="#34D399"/>
   <circle cx="385" cy="430" r="15" fill="#34D399" opacity="0.2"/>

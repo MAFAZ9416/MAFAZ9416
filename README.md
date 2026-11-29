@@ -4,13 +4,12 @@
 
 <img src="assets/hero.svg" width="100%" alt="Profile Hero"/>
 
-<img src="assets/social-links.svg" width="100%" alt="Social Links"/>
-
-<p>
-  <a href="https://mafaz-portfolio-gold.vercel.app/">Portfolio</a> |
-  <a href="https://www.linkedin.com/in/mohammed-mafaz-t-s-778602376/">LinkedIn</a> |
-  <a href="https://www.instagram.com/_mafaz__7/">Instagram</a> |
-  <a href="https://github.com/MAFAZ9416">GitHub</a>
+<p align="center">
+  <strong>CONNECT WITH ME</strong><br/>
+  <a href="https://mafaz-portfolio-gold.vercel.app/" aria-label="Open my portfolio"><img src="assets/social-portfolio.svg" width="220" alt="Portfolio — explore my work"/></a>
+  <a href="https://www.linkedin.com/in/mohammed-mafaz-t-s-778602376/" aria-label="Connect on LinkedIn"><img src="assets/social-linkedin.svg" width="220" alt="LinkedIn — let's connect"/></a>
+  <a href="https://www.instagram.com/_mafaz__7/" aria-label="Follow me on Instagram"><img src="assets/social-instagram.svg" width="220" alt="Instagram — follow my journey"/></a>
+  <a href="https://github.com/MAFAZ9416" aria-label="View my GitHub profile"><img src="assets/social-github.svg" width="220" alt="GitHub — view my repositories"/></a>
 </p>
 
 <img src="assets/about-me.svg" width="100%" alt="About Me"/>
@@ -35,7 +34,9 @@
 
 <img src="assets/projects.svg" width="100%" alt="Featured Projects"/>
 
-<p><a href="https://github.com/MAFAZ9416/velto">VELTO Conversion | verified public repository</a> | Progressly remains unlinked until a public repository can be verified.</p>
+<!-- featured-project-links:start -->
+<p align="center"><a href="https://github.com/MAFAZ9416/velto">velto</a></p>
+<!-- featured-project-links:end -->
 
 <img src="assets/learning.svg" width="100%" alt="Currently Learning"/>
 
