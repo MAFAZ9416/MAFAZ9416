@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+
+  <defs>
+    <linearGradient id="panelGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101824"/>
+      <stop offset="100%" stop-color="#080D14"/>
+    </linearGradient>
+
+    <linearGradient id="cyanGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="380" fill="#05070D"/>
+
+  <!-- Ambient glow -->
+  <ellipse cx="600" cy="190" rx="520" ry="240" fill="url(#glow)"/>
+
+  <!-- Panel Glow -->
+  <rect x="40" y="35" width="1120" height="310" rx="24"
+        fill="#22D3EE" opacity="0.07" filter="url(#softGlow)"/>
+
+  <!-- Main Panel -->
+  <rect x="40" y="35" width="1120" height="310" rx="24"
+        fill="url(#panelGradient)"
+        stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <!-- Inner Border -->
+  <rect x="50" y="45" width="1100" height="290" rx="18"
+        fill="none" stroke="#263040" stroke-width="1"/>
+
+  <!-- Header Bar -->
+  <rect x="40" y="35" width="1120" height="55" rx="24"
+        fill="#111824"/>
+
+  <rect x="40" y="70" width="1120" height="20" fill="#111824"/>
+
+  <!-- Header Divider -->
+  <line x1="40" y1="90" x2="1160" y2="90"
+        stroke="#263040" stroke-width="1"/>
+
+  <!-- Terminal Dots -->
+  <circle cx="75" cy="62" r="6" fill="#F87171"/>
+  <circle cx="95" cy="62" r="6" fill="#FBBF24"/>
+  <circle cx="115" cy="62" r="6" fill="#34D399"/>
+
+  <!-- Terminal Title -->
+  <text x="600" y="67" text-anchor="middle"
+        font-family="monospace" font-size="14"
+        fill="#94A3B8">
+    ABOUT_ME.sh
+  </text>
+
+  <!-- Section Label -->
+  <rect x="80" y="115" width="180" height="35" rx="10"
+        fill="#082F49" stroke="#22D3EE" stroke-opacity="0.4"/>
+
+  <text x="170" y="138" text-anchor="middle"
+        font-family="monospace" font-size="13"
+        fill="#22D3EE">
+    &gt; WHO_AM_I
+  </text>
+
+  <!-- Code Line 1 -->
+  <text x="90" y="185"
+        font-family="monospace" font-size="17"
+        fill="#22D3EE">
+    const developer =
+  </text>
+
+  <text x="285" y="185"
+        font-family="monospace" font-size="17"
+        fill="#C084FC">
+    "Mohammed Mafaz";
+  </text>
+
+  <!-- Code Line 2 -->
+  <text x="90" y="220"
+        font-family="monospace" font-size="17"
+        fill="#22D3EE">
+    const role =
+  </text>
+
+  <text x="220" y="220"
+        font-family="monospace" font-size="17"
+        fill="#C084FC">
+    "Backend Developer";
+  </text>
+
+  <!-- Code Line 3 -->
+  <text x="90" y="255"
+        font-family="monospace" font-size="17"
+        fill="#22D3EE">
+    const focus =
+  </text>
+
+  <text x="220" y="255"
+        font-family="monospace" font-size="17"
+        fill="#C084FC">
+    "Building scalable applications";
+  </text>
+
+  <!-- Code Line 4 -->
+  <text x="90" y="290"
+        font-family="monospace" font-size="17"
+        fill="#22D3EE">
+    const mindset =
+  </text>
+
+  <text x="260" y="290"
+        font-family="monospace" font-size="17"
+        fill="#C084FC">
+    "Learn. Build. Improve.";
+  </text>
+
+  <!-- Vertical Divider -->
+  <line x1="760" y1="120" x2="760" y2="315"
+        stroke="#263040" stroke-width="1.5"/>
+
+  <!-- Right Side Heading -->
+  <text x="810" y="145"
+        font-family="Arial, sans-serif"
+        font-size="21" font-weight="bold"
+        fill="#E6EDF3">
+    MY DEVELOPER JOURNEY
+  </text>
+
+  <!-- Journey Item 1 -->
+  <circle cx="815" cy="185" r="5" fill="#22D3EE"/>
+
+  <text x="835" y="190"
+        font-family="Arial, sans-serif"
+        font-size="16" fill="#CBD5E1">
+    Building backend applications
+  </text>
+
+  <!-- Journey Item 2 -->
+  <circle cx="815" cy="225" r="5" fill="#A855F7"/>
+
+  <text x="835" y="230"
+        font-family="Arial, sans-serif"
+        font-size="16" fill="#CBD5E1">
+    Exploring APIs &amp; databases
+  </text>
+
+  <!-- Journey Item 3 -->
+  <circle cx="815" cy="265" r="5" fill="#34D399"/>
+
+  <text x="835" y="270"
+        font-family="Arial, sans-serif"
+        font-size="16" fill="#CBD5E1">
+    Turning ideas into real projects
+  </text>
+
+  <!-- Journey Item 4 -->
+  <circle cx="815" cy="305" r="5" fill="#FBBF24"/>
+
+  <text x="835" y="310"
+        font-family="Arial, sans-serif"
+        font-size="16" fill="#CBD5E1">
+    Continuously learning &amp; growing
+  </text>
+
+  <!-- Corner Decorations -->
+  <path d="M40 125 L40 105 L60 105"
+        fill="none" stroke="#22D3EE" stroke-width="3"/>
+
+  <path d="M1160 255 L1160 275 L1140 275"
+        fill="none" stroke="#22D3EE" stroke-width="3"/>
+
+</svg>
