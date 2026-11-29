@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550">
+
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080D16"/>
+    </linearGradient>
+
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="550" fill="#05070D"/>
+
+  <!-- Ambient Glow -->
+  <ellipse cx="600" cy="270" rx="550" ry="300"
+           fill="#8B5CF6" opacity="0.06"/>
+
+  <!-- Heading -->
+  <text x="600" y="55" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="27" font-weight="bold"
+        fill="#E6EDF3">
+    TECHNOLOGY STACK
+  </text>
+
+  <text x="600" y="82" text-anchor="middle"
+        font-family="monospace" font-size="13"
+        fill="#94A3B8">
+    // TOOLS I USE TO BUILD
+  </text>
+
+  <!-- CATEGORY 1 -->
+  <text x="80" y="130"
+        font-family="monospace"
+        font-size="15" font-weight="bold"
+        fill="#A855F7">
+    01 / BACKEND
+  </text>
+
+  <!-- Python -->
+  <g transform="translate(70,150)">
+    <rect width="240" height="100" rx="18"
+          fill="#8B5CF6" opacity="0.08" filter="url(#glow)"/>
+    <rect width="240" height="100" rx="18"
+          fill="url(#card)" stroke="#263040"/>
+    <rect x="1" y="1" width="238" height="98" rx="18"
+          fill="none" stroke="#8B5CF6" stroke-opacity="0.35"/>
+
+    <rect x="25" y="25" width="50" height="50" rx="12" fill="#3776AB"/>
+    <rect x="45" y="40" width="40" height="40" rx="12" fill="#FFD43B"/>
+    <circle cx="40" cy="35" r="3" fill="#FFFFFF"/>
+    <circle cx="65" cy="65" r="3" fill="#FFFFFF"/>
+
+    <text x="105" y="43" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+      Python
+    </text>
+    <text x="105" y="66" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      Language
+    </text>
+  </g>
+
+  <!-- Django -->
+  <g transform="translate(330,150)">
+    <rect width="240" height="100" rx="18"
+          fill="url(#card)" stroke="#263040"/>
+    <rect x="1" y="1" width="238" height="98" rx="18"
+          fill="none" stroke="#34D399" stroke-opacity="0.35"/>
+
+    <rect x="25" y="25" width="50" height="50" rx="12" fill="#092E20"/>
+    <text x="50" y="60" text-anchor="middle"
+          fill="#44B78B" font-family="Arial, sans-serif"
+          font-size="30" font-weight="bold">
+      D
+    </text>
+
+    <text x="105" y="43" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+      Django
+    </text>
+    <text x="105" y="66" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      Framework
+    </text>
+  </g>
+
+  <!-- DRF -->
+  <g transform="translate(590,150)">
+    <rect width="240" height="100" rx="18"
+          fill="url(#card)" stroke="#263040"/>
+    <rect x="1" y="1" width="238" height="98" rx="18"
+          fill="none" stroke="#22D3EE" stroke-opacity="0.35"/>
+
+    <rect x="25" y="25" width="50" height="50" rx="12" fill="#082F49"/>
+    <text x="50" y="57" text-anchor="middle"
+          fill="#22D3EE" font-family="monospace"
+          font-size="17" font-weight="bold">
+      API
+    </text>
+
+    <text x="105" y="43" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+      DRF
+    </text>
+    <text x="105" y="66" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      REST Framework
+    </text>
+  </g>
+
+  <!-- FastAPI -->
+  <g transform="translate(850,150)">
+    <rect width="240" height="100" rx="18"
+          fill="url(#card)" stroke="#263040"/>
+    <rect x="1" y="1" width="238" height="98" rx="18"
+          fill="none" stroke="#34D399" stroke-opacity="0.35"/>
+
+    <rect x="25" y="25" width="50" height="50" rx="12" fill="#102A26"/>
+    <text x="50" y="58" text-anchor="middle"
+          fill="#34D399" font-family="monospace"
+          font-size="25" font-weight="bold">
+      F
+    </text>
+
+    <text x="105" y="43" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+      FastAPI
+    </text>
+    <text x="105" y="66" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      API Framework
+    </text>
+  </g>
+
+  <!-- CATEGORY 2 -->
+  <text x="80" y="295"
+        font-family="monospace"
+        font-size="15" font-weight="bold"
+        fill="#22D3EE">
+    02 / DATABASES
+  </text>
+
+  <!-- MySQL -->
+  <g transform="translate(70,315)">
+    <rect width="240" height="100" rx="18"
+          fill="url(#card)" stroke="#263040"/>
+    <rect x="1" y="1" width="238" height="98" rx="18"
+          fill="none" stroke="#22D3EE" stroke-opacity="0.35"/>
+
+    <rect x="25" y="25" width="50" height="50" rx="12" fill="#102A3A"/>
+    <text x="50" y="57" text-anchor="middle"
+          fill="#22D3EE" font-family="monospace"
+          font-size="19" font-weight="bold">
+      SQL
+    </text>
+
+    <text x="105" y="43" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+      MySQL
+    </text>
+    <text x="105" y="66" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      Database
+    </text>
+  </g>
+
+  <!-- PostgreSQL -->
+  <g transform="translate(330,315)">
+    <rect width="240" height="100" rx="18"
+          fill="url(#card)" stroke="#263040"/>
+    <rect x="1" y="1" width="238" height="98" rx="18"
+          fill="none" stroke="#8B5CF6" stroke-opacity="0.35"/>
+
+    <rect x="25" y="25" width="50" height="50" rx="12" fill="#18243A"/>
+    <text x="50" y="57" text-anchor="middle"
+          fill="#A5B4FC" font-family="monospace"
+          font-size="19" font-weight="bold">
+      PG
+    </text>
+
+    <text x="105" y="43" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+      PostgreSQL
+    </text>
+    <text x="105" y="66" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      Database
+    </text>
+  </g>
+
+  <!-- MongoDB -->
+  <g transform="translate(590,315)">
+    <rect width="240" height="100" rx="18"
+          fill="url(#card)" stroke="#263040"/>
+    <rect x="1" y="1" width="238" height="98" rx="18"
+          fill="none" stroke="#34D399" stroke-opacity="0.35"/>
+
+    <rect x="25" y="25" width="50" height="50" rx="12" fill="#102A20"/>
+    <text x="50" y="57" text-anchor="middle"
+          fill="#34D399" font-family="monospace"
+          font-size="19" font-weight="bold">
+      DB
+    </text>
+
+    <text x="105" y="43" fill="#E6EDF3"
+          font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+      MongoDB
+    </text>
+    <text x="105" y="66" fill="#94A3B8"
+          font-family="monospace" font-size="12">
+      NoSQL
+    </text>
+  </g>
+
+  <!-- CATEGORY 3 -->
+  <text x="80" y="460"
+        font-family="monospace"
+        font-size="15" font-weight="bold"
+        fill="#A855F7">
+    03 / TOOLS &amp; ECOSYSTEM
+  </text>
+
+  <!-- Git -->
+  <g transform="translate(70,475)">
+    <rect width="240" height="65" rx="15"
+          fill="url(#card)" stroke="#263040"/>
+    <text x="120" y="28" text-anchor="middle"
+          fill="#E6EDF3" font-family="Arial, sans-serif"
+          font-size="17" font-weight="bold">
+      Git &amp; GitHub
+    </text>
+    <text x="120" y="48" text-anchor="middle"
+          fill="#94A3B8" font-family="monospace"
+          font-size="11">
+      Version Control
+    </text>
+  </g>
+
+  <!-- Docker -->
+  <g transform="translate(330,475)">
+    <rect width="240" height="65" rx="15"
+          fill="url(#card)" stroke="#263040"/>
+    <text x="120" y="28" text-anchor="middle"
+          fill="#E6EDF3" font-family="Arial, sans-serif"
+          font-size="17" font-weight="bold">
+      Docker
+    </text>
+    <text x="120" y="48" text-anchor="middle"
+          fill="#94A3B8" font-family="monospace"
+          font-size="11">
+      Containers
+    </text>
+  </g>
+
+  <!-- React -->
+  <g transform="translate(590,475)">
+    <rect width="240" height="65" rx="15"
+          fill="url(#card)" stroke="#263040"/>
+    <text x="120" y="28" text-anchor="middle"
+          fill="#E6EDF3" font-family="Arial, sans-serif"
+          font-size="17" font-weight="bold">
+      React
+    </text>
+    <text x="120" y="48" text-anchor="middle"
+          fill="#94A3B8" font-family="monospace"
+          font-size="11">
+      UI Development
+    </text>
+  </g>
+
+  <!-- VS Code -->
+  <g transform="translate(850,475)">
+    <rect width="240" height="65" rx="15"
+          fill="url(#card)" stroke="#263040"/>
+    <text x="120" y="28" text-anchor="middle"
+          fill="#E6EDF3" font-family="Arial, sans-serif"
+          font-size="17" font-weight="bold">
+      VS Code
+    </text>
+    <text x="120" y="48" text-anchor="middle"
+          fill="#94A3B8" font-family="monospace"
+          font-size="11">
+      Development Tool
+    </text>
+  </g>
+
+</svg>
