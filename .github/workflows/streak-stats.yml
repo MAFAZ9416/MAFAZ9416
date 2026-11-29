@@ -3,9 +3,8 @@ name: Refresh profile statistics
 on:
   workflow_call:
     secrets:
-      GITHUB_TOKEN:
+      GH_TOKEN:
         required: true
-  workflow_dispatch:
 
 permissions:
   contents: write
@@ -24,7 +23,7 @@ jobs:
 
       - name: Generate profile data
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
         run: python scripts/generate_chart.py
 
       - name: Commit changed dashboard SVGs

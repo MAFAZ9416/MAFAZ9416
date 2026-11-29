@@ -9,7 +9,8 @@
 <p>
   <a href="https://mafaz-portfolio-gold.vercel.app/">Portfolio</a> |
   <a href="https://www.linkedin.com/in/mohammed-mafaz-t-s-778602376/">LinkedIn</a> |
-  <a href="https://www.instagram.com/_mafaz__7/">Instagram</a>
+  <a href="https://www.instagram.com/_mafaz__7/">Instagram</a> |
+  <a href="https://github.com/MAFAZ9416">GitHub</a>
 </p>
 
 <img src="assets/about-me.svg" width="100%" alt="About Me"/>
@@ -26,7 +27,11 @@
 
 <img src="assets/contributions.svg" width="100%" alt="Contributions"/>
 
-<img src="assets/snake.svg" width="100%" alt="Animated contribution graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-contribution-grid-snake.svg"/>
+  <img src="assets/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution graph"/>
+</picture>
 
 <img src="assets/projects.svg" width="100%" alt="Featured Projects"/>
 

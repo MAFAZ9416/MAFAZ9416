@@ -485,9 +485,9 @@ def write_outputs(data: dict[str, Any]) -> None:
 
 
 def main() -> int:
-    token = os.environ.get("GITHUB_TOKEN")
+    token = os.environ.get("GH_TOKEN")
     if not token:
-        print("GITHUB_TOKEN is required to fetch public contribution data.", file=sys.stderr)
+        print("GH_TOKEN is required to fetch public contribution data.", file=sys.stderr)
         return 2
     try:
         data = fetch_profile_data(token)
