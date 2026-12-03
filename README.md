@@ -35,7 +35,7 @@
 <img src="assets/projects.svg" width="100%" alt="Featured Projects"/>
 
 <!-- featured-project-links:start -->
-<p align="center"><a href="https://github.com/MAFAZ9416/velto">velto</a> | <a href="https://github.com/MAFAZ9416/Backend_django">Backend_django</a> | <a href="https://github.com/MAFAZ9416/Blog">Blog</a></p>
+<p align="center"><a href="https://github.com/MAFAZ9416/velto">velto</a> | <a href="https://github.com/MAFAZ9416/JMC-MORAL-EVENT">JMC-MORAL-EVENT</a> | <a href="https://github.com/MAFAZ9416/Backend_django">Backend_django</a></p>
 <!-- featured-project-links:end -->
 
 <img src="assets/learning.svg" width="100%" alt="Currently Learning"/>
